@@ -1,0 +1,33 @@
+<div class="container-fluid">
+  <div class="row min-vh-100 justify-content-center align-items-center g-0">
+    <!-- Auth Panel -->
+    <div class="col-lg-5 col-md-8 col-12 p-4">
+      <div class="auth-panel">
+        <h2 class="mb-4">Welcome!</h2>
+
+        <form autocomplete="off">
+          <div class="mb-3">
+            <label class="form-label small text-muted">Email</label>
+            <input type="email" [(ngModel)]="loginObj.userName" name="userName" class="form-control" placeholder="Enter your email">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label small text-muted">Password</label>
+            <div class="input-group">
+              <input type="password" [(ngModel)]="loginObj.password" name="password" class="form-control" placeholder="Enter your password">
+              <button class="btn btn-outline-secondary" type="button" id="togglePwd">👁️</button>
+            </div>
+          </div>
+
+          <div class="d-grid mt-4">
+            <button type="button" class="btn btn-success btn-lg" (click)="onLogin()">Login</button>
+          </div>
+        </form>
+         <p class="text-center text-muted small mt-4 mb-0">
+            © 2025 Fees Tracking App. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
